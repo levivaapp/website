@@ -98,8 +98,8 @@ def bereich_seite(key):
             f'<div class="trioi">{bd.shot(sh, "Leviva App: " + t).replace("../assets", "assets")}<h3>{E(t)}</h3><p>{E(x)}</p></div>' for t, x, sh in items) + "</div></section>"
     coach = ""
     if key in ("bewegung", "mental"):
-        coach = f"""<section><h2>Roxie und Cilian zeigen dir jede Übung</h2>
-<p>In Leviva begleiten dich zwei Coaches durch die Übungen, ruhig und in sauberer Technik. <a href="coaches.html">Mehr über Roxie und Cilian</a>.</p>
+        coach = f"""<section><h2>Roxie und Kilian zeigen dir jede Übung</h2>
+<p>In Leviva begleiten dich zwei Coaches durch die Übungen, ruhig und in sauberer Technik. <a href="coaches.html">Mehr über Roxie und Kilian</a>.</p>
 <div class="coaches2">{"".join(f'<a href="coaches.html"><img src="assets/img/{c["aktion"]}.webp" alt="{E(c["alt"])}" width="480" height="480" loading="lazy"><b>{c["name"]}</b></a>' for c in COACHES)}</div></section>"""
     body = f"""{kr}
 <section class="bhero" style="padding-top:0"><div class="g">
@@ -130,9 +130,9 @@ def coaches_seite():
 <div><h2>{c["name"]}</h2><p>{E(c["text"])}</p></div></article>""" for c in COACHES)
     body = f"""{kr}
 <span class="rubrik">Coaches</span>
-<h1>Roxie und Cilian: deine Coaches in Leviva</h1>
+<h1>Roxie und Kilian: deine Coaches in Leviva</h1>
 <p class="lead">In Leviva zeigen dir zwei Coaches jede Übung vor: langsam, sauber und so, dass du sie zu Hause nachmachen kannst.</p>
-<p class="hinweis"><b>Offen gesagt:</b> Roxie und Cilian sind keine echten Personen. Sie sind mit künstlicher Intelligenz erstellt, damit jede Übung im gleichen ruhigen Stil gezeigt werden kann. Was sie zeigen, ist auf sichere Technik ausgerichtet.</p>
+<p class="hinweis"><b>Offen gesagt:</b> Roxie und Kilian sind keine echten Personen. Sie sind mit künstlicher Intelligenz erstellt, damit jede Übung im gleichen ruhigen Stil gezeigt werden kann. Was sie zeigen, ist auf sichere Technik ausgerichtet.</p>
 {cs}
 <h2>Wer hinter Leviva steht</h2>
 <p>Leviva entsteht in Appenzell, bei der Breitenmoser Appenzeller Fleischspezialitäten AG. Verantwortlich ist Roman Ehrbar, Mitglied der Geschäftsleitung. Die Idee: eine App, die Gesundheit einfach macht, ohne Druck und ohne Versprechen, die niemand halten kann.</p>
@@ -141,7 +141,7 @@ def coaches_seite():
 <p>Leviva ist kein Medizinprodukt. Die App stellt keine Diagnosen und ersetzt keine ärztliche Beratung.</p>
 {cta(p)}"""
     extra = ld_tags(krld)
-    return bs.seite("Roxie und Cilian: die Coaches in Leviva", "Roxie und Cilian zeigen dir in Leviva jede Übung, ruhig und in sauberer Technik. Und wer hinter Leviva steht, aus Appenzell.", "coaches.html", body, p=p, extra=extra)
+    return bs.seite("Roxie und Kilian: die Coaches in Leviva", "Roxie und Kilian zeigen dir in Leviva jede Übung, ruhig und in sauberer Technik. Und wer hinter Leviva steht, aus Appenzell.", "coaches.html", body, p=p, extra=extra)
 
 
 def artikel_seite(slug):
@@ -206,7 +206,7 @@ def index_zusatz():
     ks += '<a class="kart" href="rechner.html"><span class="rubrik" style="margin:0">Rechner</span><b>Wie viele Kalorien und wie viel Protein brauchst du?</b></a>'
     return f"""<section id="coaches" style="background:var(--leinen)"><div class="wrap">
 <span class="rubrik">Coaches</span>
-<h2>Roxie und Cilian zeigen dir jede Übung</h2>
+<h2>Roxie und Kilian zeigen dir jede Übung</h2>
 <p class="lead">Ruhig, sauber und so, dass du sie zu Hause nachmachen kannst. Beide sind mit KI erstellt, damit jede Übung im gleichen Stil gezeigt wird.</p>
 <div class="coaches2">{cs}</div>
 <p style="margin-top:18px"><a class="mehr" href="coaches.html">Mehr über die Coaches</a></p>
