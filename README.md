@@ -1,0 +1,8 @@
+# Webseite leviva.app
+
+Statische Webseite, gehostet auf Netlify.
+
+- Quellen: `build_site.py`, `build_drafts.py`, `seiten.py`, `inhalte.py`, Bilder in `assets/`
+- Bauen: `python3 build_site.py` erzeugt den Ordner `site/`
+- Veröffentlicht wird `site/` (siehe `netlify.toml`). Den Ordner nach jeder Änderung neu bauen und mitcommitten.
+- Formulare (Warteliste, Kontakt) laufen über Netlify Forms.
