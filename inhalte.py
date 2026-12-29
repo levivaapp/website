@@ -1,4 +1,4 @@
-"""Inhalte der Unterseiten von leviva.app: Bereiche, Coaches, Ratgeber.
+"""Inhalte der Unterseiten von leviva-app.ch: Bereiche, Coaches, Ratgeber.
 Gesundheitsaussagen stammen aus der App Leviva und tragen ihre Quelle."""
 
 SRC = {

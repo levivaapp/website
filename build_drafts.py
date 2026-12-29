@@ -6,7 +6,7 @@ OUT = os.path.join(os.path.dirname(__file__), "entwuerfe")
 os.makedirs(OUT, exist_ok=True)
 E = html.escape
 
-SITE = "https://leviva.app/"
+SITE = "https://leviva-app.ch/"
 TITLE = "Leviva: Gesünder leben, ein kleiner Schritt nach dem anderen"
 DESC = ("Leviva begleitet dich bei Ernährung, Bewegung, Schlaf und Kopf. Kleine Schritte statt strenger Regeln, "
         "mit Quellen, aus der Schweiz. Jetzt auf die Warteliste.")

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baut die Webseite leviva.app aus Entwurf C: alle Seiten, CSS-Datei, robots, sitemap, .htaccess."""
+"""Baut die Webseite leviva-app.ch aus Entwurf C: alle Seiten, CSS-Datei, robots, sitemap, .htaccess."""
 import os, re, shutil, html, json
 import build_drafts as bd
 
@@ -156,8 +156,8 @@ Schweiz</address>
 <h2>Verantwortlich für Leviva</h2>
 <p>Roman Ehrbar, Mitglied der Geschäftsleitung</p>
 <h2>Kontakt</h2>
-<p>E-Mail: <a href="mailto:info@leviva.app">info@leviva.app</a><br>
-Kontaktformular: <a href="kontakt.html">leviva.app/kontakt</a></p>
+<p>E-Mail: <a href="mailto:info@leviva-app.ch">info@leviva-app.ch</a><br>
+Kontaktformular: <a href="kontakt.html">leviva-app.ch/kontakt</a></p>
 <h2>Kein Medizinprodukt</h2>
 <p>Leviva ist eine App für Gesundheit und Fitness. Sie stellt keine Diagnosen und ersetzt keine ärztliche Beratung. Bei Beschwerden wende dich an eine Fachperson.</p>
 <h2>Haftung</h2>
@@ -166,15 +166,15 @@ Kontaktformular: <a href="kontakt.html">leviva.app/kontakt</a></p>
 <p>Texte, Logo und Gestaltung gehören der Breitenmoser Appenzeller Fleischspezialitäten AG. Ein Teil der Bilder ist mit künstlicher Intelligenz erstellt. Die Bildschirme der App zeigen Beispieldaten.</p>"""
 
 DATENSCHUTZ = """<span class="rubrik">Rechtliches</span>
-<h1>Datenschutzerklärung für leviva.app</h1>
+<h1>Datenschutzerklärung für leviva-app.ch</h1>
 <p class="hinweis"><b>Entwurf zur rechtlichen Prüfung.</b> Dieser Text ist noch nicht freigegeben und muss vor dem Start von einer Fachperson geprüft werden.</p>
 <p>Stand: 29. Dezember 2026</p>
-<p>Hier steht, welche Personendaten wir auf dieser Webseite bearbeiten, wozu und welche Rechte du hast. Sie gilt für die Webseite leviva.app. Für die App Leviva gibt es eine eigene Datenschutzerklärung, die wir mit dem Start der App veröffentlichen.</p>
+<p>Hier steht, welche Personendaten wir auf dieser Webseite bearbeiten, wozu und welche Rechte du hast. Sie gilt für die Webseite leviva-app.ch. Für die App Leviva gibt es eine eigene Datenschutzerklärung, die wir mit dem Start der App veröffentlichen.</p>
 <p>Wir richten uns nach dem Schweizer Datenschutzgesetz (DSG) und, soweit anwendbar, nach der Datenschutz-Grundverordnung der EU (DSGVO).</p>
 
 <h2>1. Verantwortlich</h2>
 <address>Breitenmoser Appenzeller Fleischspezialitäten AG<br>Sägehüslistrasse 13, 9050 Appenzell Steinegg, Schweiz<br>
-E-Mail: <a href="mailto:info@leviva.app">info@leviva.app</a></address>
+E-Mail: <a href="mailto:info@leviva-app.ch">info@leviva-app.ch</a></address>
 <p>Ansprechperson für Fragen zum Datenschutz: Roman Ehrbar.</p>
 
 <h2>2. Was wir nicht tun</h2>
@@ -192,19 +192,19 @@ E-Mail: <a href="mailto:info@leviva.app">info@leviva.app</a></address>
 <p>Wenn du dich auf die Warteliste einträgst, speichern wir deine E-Mail-Adresse und den Zeitpunkt der Anmeldung.</p>
 <ul>
 <li><b>Zweck:</b> Wir schicken dir eine E-Mail, sobald Leviva im App Store und bei Google Play erscheint. Andere E-Mails schicken wir dir nicht.</li>
-<li><b>Rechtsgrundlage:</b> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du kannst sie jederzeit widerrufen, mit einer Nachricht an info@leviva.app.</li>
+<li><b>Rechtsgrundlage:</b> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du kannst sie jederzeit widerrufen, mit einer Nachricht an info@leviva-app.ch.</li>
 <li><b>Speicherdauer:</b> bis zum Start von Leviva, danach löschen wir die Liste. Wenn du dich vorher abmeldest, löschen wir deine Adresse sofort.</li>
-<li><b>Ort:</b> Die Einträge speichert Netlify für uns (Netlify Forms, siehe Ziffer 3). Zusätzlich bekommen wir eine Benachrichtigung an info@leviva.app. Netlify prüft die Einträge automatisch auf Spam und kann dafür technische Angaben wie die IP-Adresse bearbeiten. Wir nutzen keinen Newsletter-Dienst.</li>
+<li><b>Ort:</b> Die Einträge speichert Netlify für uns (Netlify Forms, siehe Ziffer 3). Zusätzlich bekommen wir eine Benachrichtigung an info@leviva-app.ch. Netlify prüft die Einträge automatisch auf Spam und kann dafür technische Angaben wie die IP-Adresse bearbeiten. Wir nutzen keinen Newsletter-Dienst.</li>
 </ul>
 
 <h2>5. Kontaktformular und E-Mail</h2>
-<p>Wenn du uns über das Kontaktformular oder per E-Mail schreibst, bearbeiten wir deinen Namen, deine E-Mail-Adresse und deine Nachricht, um dir zu antworten. Das Formular wird über Netlify Forms übermittelt und dort gespeichert, und wir bekommen die Nachricht per E-Mail an info@leviva.app. Wir löschen die Nachrichten bei Netlify und im Postfach, wenn deine Anfrage erledigt ist, ausser wir müssen sie von Gesetzes wegen aufbewahren. Rechtsgrundlage ist unser berechtigtes Interesse, deine Anfrage zu beantworten, oder die Vorbereitung eines Vertrags (Art. 6 Abs. 1 lit. b und f DSGVO).</p>
+<p>Wenn du uns über das Kontaktformular oder per E-Mail schreibst, bearbeiten wir deinen Namen, deine E-Mail-Adresse und deine Nachricht, um dir zu antworten. Das Formular wird über Netlify Forms übermittelt und dort gespeichert, und wir bekommen die Nachricht per E-Mail an info@leviva-app.ch. Wir löschen die Nachrichten bei Netlify und im Postfach, wenn deine Anfrage erledigt ist, ausser wir müssen sie von Gesetzes wegen aufbewahren. Rechtsgrundlage ist unser berechtigtes Interesse, deine Anfrage zu beantworten, oder die Vorbereitung eines Vertrags (Art. 6 Abs. 1 lit. b und f DSGVO).</p>
 
 <h2>6. Weitergabe</h2>
 <p>Wir verkaufen keine Personendaten und geben sie nicht für Werbung weiter. Empfänger sind nur unsere Dienstleister, die uns beim Betrieb helfen, hier Netlify (USA) für Webseite und Formulare und Infomaniak Network SA (Genf, Schweiz) für E-Mail. Sie bearbeiten die Daten nur in unserem Auftrag.</p>
 
 <h2>7. Deine Rechte</h2>
-<p>Du kannst Auskunft über deine Daten verlangen, sie berichtigen oder löschen lassen, die Bearbeitung einschränken, eine Kopie erhalten und einer Bearbeitung widersprechen. Schreib uns dafür an info@leviva.app.</p>
+<p>Du kannst Auskunft über deine Daten verlangen, sie berichtigen oder löschen lassen, die Bearbeitung einschränken, eine Kopie erhalten und einer Bearbeitung widersprechen. Schreib uns dafür an info@leviva-app.ch.</p>
 <p>Du kannst dich auch bei einer Aufsichtsbehörde beschweren. In der Schweiz ist das der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB), in der EU die Behörde deines Wohnsitzlandes.</p>
 
 <h2>8. Sicherheit</h2>
@@ -227,7 +227,7 @@ KONTAKT = """<span class="rubrik">Kontakt</span>
 </form>
 <p class="wl-msg" role="status" aria-live="polite"></p>
 <h2>Oder per E-Mail</h2>
-<p><a href="mailto:info@leviva.app">info@leviva.app</a></p>"""
+<p><a href="mailto:info@leviva-app.ch">info@leviva-app.ch</a></p>"""
 
 
 def build_index():
@@ -280,7 +280,7 @@ def main():
     pages = {
         "index.html": build_index(),
         "impressum.html": seite("Impressum | Leviva", "Impressum von Leviva, einem Angebot der Breitenmoser Appenzeller Fleischspezialitäten AG, Appenzell.", "impressum.html", IMPRESSUM),
-        "datenschutz.html": seite("Datenschutzerklärung | Leviva", "Welche Daten leviva.app bearbeitet, wozu und welche Rechte du hast. Keine Cookies, keine Analysedienste.", "datenschutz.html", DATENSCHUTZ),
+        "datenschutz.html": seite("Datenschutzerklärung | Leviva", "Welche Daten leviva-app.ch bearbeitet, wozu und welche Rechte du hast. Keine Cookies, keine Analysedienste.", "datenschutz.html", DATENSCHUTZ),
         "kontakt.html": seite("Kontakt | Leviva", "Schreib dem Team von Leviva: Fragen, Ideen oder Rückmeldungen zur App für Ernährung, Bewegung, Schlaf und Kopf.", "kontakt.html", KONTAKT),
         "warteliste-danke.html": meldung("Danke", "Du bist auf der Warteliste", "<p>Danke. Wir melden uns, sobald Leviva im App Store und bei Google Play erscheint.</p>", "warteliste-danke.html"),
         "kontakt-danke.html": meldung("Danke", "Danke für deine Nachricht", "<p>Wir melden uns so bald wie möglich bei dir.</p>", "kontakt-danke.html"),
@@ -302,7 +302,7 @@ def main():
         open(os.path.join(OUT, name), "w").write(doc)
 
     open(os.path.join(OUT, "robots.txt"), "w").write(
-        "User-agent: *\nAllow: /\n\nSitemap: https://leviva.app/sitemap.xml\n")
+        "User-agent: *\nAllow: /\n\nSitemap: https://leviva-app.ch/sitemap.xml\n")
     urls = [("", "1.0")] + [(f"{k}.html", "0.9") for k in BEREICHE] + [("coaches.html", "0.7"), ("rechner.html", "0.8"), ("ratgeber/index.html", "0.8")] \
         + [(f"ratgeber/{k}.html", "0.8") for k in ARTIKEL] + [("kontakt.html", "0.5"), ("impressum.html", "0.3"), ("datenschutz.html", "0.3")]
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
@@ -322,7 +322,7 @@ def main():
     print("ok", sorted(pages))
 
 
-HTACCESS = r"""# leviva.app
+HTACCESS = r"""# leviva-app.ch
 Options -Indexes
 ErrorDocument 404 /404.html
 
@@ -331,7 +331,7 @@ RewriteEngine On
 # Immer HTTPS und ohne www
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
-RewriteRule ^ https://leviva.app%{REQUEST_URI} [L,R=301]
+RewriteRule ^ https://leviva-app.ch%{REQUEST_URI} [L,R=301]
 # Saubere Adressen: /kontakt statt /kontakt.html
 RewriteCond %{REQUEST_FILENAME}.html -f
 RewriteRule ^([a-z0-9-]+)/?$ $1.html [L]

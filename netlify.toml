@@ -1,4 +1,4 @@
-# leviva.app auf Netlify. Die Seite wird lokal mit build_site.py gebaut, veröffentlicht wird der Ordner site/.
+# leviva-app.ch auf Netlify. Die Seite wird lokal mit build_site.py gebaut, veröffentlicht wird der Ordner site/.
 [build]
   publish = "site"
 

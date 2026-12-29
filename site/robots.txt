@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://leviva.app/sitemap.xml
+Sitemap: https://leviva-app.ch/sitemap.xml

@@ -1,4 +1,4 @@
-"""Bereichsseiten, Coaches und Ratgeber für leviva.app."""
+"""Bereichsseiten, Coaches und Ratgeber für leviva-app.ch."""
 import json, html
 import build_drafts as bd
 import build_site as bs

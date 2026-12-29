@@ -1,4 +1,4 @@
-# Webseite leviva.app
+# Webseite leviva-app.ch
 
 Statische Webseite, gehostet auf Netlify.
 
