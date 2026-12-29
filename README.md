@@ -1,6 +1,6 @@
 # Webseite leviva-app.ch
 
-Statische Webseite, gehostet auf Netlify.
+Statische Webseite für https://leviva-app.ch, gehostet auf Netlify.
 
 - Quellen: `build_site.py`, `build_drafts.py`, `seiten.py`, `inhalte.py`, Bilder in `assets/`
 - Bauen: `python3 build_site.py` erzeugt den Ordner `site/`
