@@ -47,12 +47,12 @@ BEREICHE = {
         title="Krafttraining zu Hause und Gym-Tagebuch | Leviva",
         desc="Krafttraining zu Hause mit Videos, auch ohne Geräte, und ein Gym-Tagebuch, das sich jede Übung, jeden Satz und jedes Gewicht merkt. Dazu deine Schritte.",
         h1="Dein Gym-Tagebuch, das sich alles merkt",
-        lead="Wie viel Gewicht hattest du letzte Woche an der Brustpresse? Leviva weiss es. Dazu zählen deine Schritte, und für zu Hause gibt es Workouts mit Videos von Roxie und Cilian.",
+        lead="Wie viel Gewicht hattest du letzte Woche an der Brustpresse? Leviva weiss es. Dazu zählen deine Schritte, und für zu Hause gibt es Workouts mit Videos von Roxie und Kilian.",
         bild="coach-ausfallschritt", alt="Coachin macht einen Ausfallschritt mit einem Fuss auf einem Hocker", shot="app-training",
         features=[
             ("Übung eintragen, wie es dir passt", "Fotografiere das Gerät, schreib «Brustpresse 3 × 10 mit 40 kg» oder wähle aus einer Liste mit 40 Geräten. Die Sätze vom letzten Mal sind schon ausgefüllt."),
             ("Fortschritt sehen", "Pro Übung siehst du, wie sich Gewicht und Wiederholungen entwickeln. So weisst du, wann es Zeit für mehr ist."),
-            ("Workouts mit Videos", "Kurze Workouts für zu Hause, ohne Geräte oder mit Hanteln. Roxie und Cilian zeigen jede Übung langsam und sauber vor."),
+            ("Workouts mit Videos", "Kurze Workouts für zu Hause, ohne Geräte oder mit Hanteln. Roxie und Kilian zeigen jede Übung langsam und sauber vor."),
             ("Schritte und Nachtragen", "Schritte kommen aus Apple Health oder Health Connect. Training kannst du auch für gestern oder ein anderes Datum eintragen."),
         ],
         schritte=[("Übung wählen", "Foto vom Gerät, Text oder Liste."), ("Sätze eintragen", "Wiederholungen und Gewicht, vorausgefüllt vom letzten Mal."), ("Weiterkommen", "Kurve anschauen und beim nächsten Mal ein wenig mehr.")],
@@ -61,7 +61,7 @@ BEREICHE = {
         faq=[
             ("Brauche ich ein Fitnessabo?", "Nein. Die Workouts funktionieren zu Hause, ohne Geräte oder mit zwei Hanteln. Das Gym-Tagebuch ist für alle, die ins Studio gehen."),
             ("Kann ich ein Training nachtragen?", "Ja. Du wählst Heute, Gestern, Vorgestern oder ein Datum."),
-            ("Wer zeigt die Übungen?", "Roxie und Cilian, die Coaches in Leviva. Sie sind mit KI erstellt und zeigen jede Übung in ruhigem Tempo und sauberer Technik."),
+            ("Wer zeigt die Übungen?", "Roxie und Kilian, die Coaches in Leviva. Sie sind mit KI erstellt und zeigen jede Übung in ruhigem Tempo und sauberer Technik."),
         ]),
     "schlaf": dict(
         name="Schlaf und Erholung", key=2, farbe="#9483C0", flaeche="#EEEAF6", text="#63539A",
@@ -110,8 +110,8 @@ BEREICHE = {
 COACHES = [
     dict(name="Roxie", bild="coach-roxie", aktion="coach-hanteln-laecheln", alt="Roxie im salbeigrünen Shirt mit zwei Kurzhanteln",
          text="Roxie zeigt dir die Übungen für Kraft, Beweglichkeit und Yoga. Ruhig, Schritt für Schritt und so, dass du es zu Hause nachmachen kannst."),
-    dict(name="Cilian", bild="coach-cilian", aktion="coach-cilian-bizeps", alt="Cilian im salbeigrünen Shirt beim Bizeps-Curl mit Kurzhanteln",
-         text="Cilian zeigt dir die Übungen für Kraft und das Training mit Hanteln. Sauber, in ruhigem Tempo und mit Blick auf die richtige Technik."),
+    dict(name="Kilian", bild="coach-kilian", aktion="coach-kilian-bizeps", alt="Kilian im salbeigrünen Shirt beim Bizeps-Curl mit Kurzhanteln",
+         text="Kilian zeigt dir die Übungen für Kraft und das Training mit Hanteln. Sauber, in ruhigem Tempo und mit Blick auf die richtige Technik."),
 ]
 
 ARTIKEL = {
@@ -234,7 +234,7 @@ ARTIKEL.update({
             ("Warum sich Krafttraining lohnt", ["Ab etwa 30 Jahren verliert der Körper ohne Training jedes Jahrzehnt einen Teil seiner Muskelmasse. Muskeln sind wichtig für Kraft im Alltag, stabile Gelenke, starke Knochen und einen guten Stoffwechsel.", "Die WHO empfiehlt Krafttraining an mindestens 2 Tagen pro Woche. Eine Auswertung von Studien fand: Schon 30 bis 60 Minuten Krafttraining pro Woche gehen mit einem 10 bis 20 % tieferen Sterberisiko einher."]),
             ("5 Übungen ohne Geräte", ["__liste__", "Kniebeugen, zum Beispiel vom Stuhl aufstehen und wieder absitzen.", "Liegestütze an der Wand oder auf den Knien.", "Ausfallschritte.", "Brücke: in Rückenlage das Becken heben.", "Unterarmstütz (Plank)."]),
             ("Wie oft und wie viel", ["2 bis 3 Durchgänge mit je 8 bis 15 Wiederholungen reichen. Wichtig ist, dass die letzten Wiederholungen anstrengend sind. Wenn es leicht wird, mach mehr Wiederholungen oder nimm eine schwerere Variante."]),
-            ("So hilft dir Leviva", ["In Leviva zeigen dir Roxie und Cilian jede Übung im Video, langsam und sauber. Du kannst Workouts für zu Hause starten und siehst, wie deine Woche lief."]),
+            ("So hilft dir Leviva", ["In Leviva zeigen dir Roxie und Kilian jede Übung im Video, langsam und sauber. Du kannst Workouts für zu Hause starten und siehst, wie deine Woche lief."]),
         ],
         quellen=["who", "momma"]),
     "schlaf-und-abnehmen": dict(
