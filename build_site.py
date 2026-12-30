@@ -6,7 +6,14 @@ import build_drafts as bd
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "site")
 E = html.escape
-HEUTE = "2026-12-11"
+HEUTE = "2026-12-30"
+
+
+def saubere_adressen(text):
+    """https://leviva-app.ch/kontakt.html -> https://leviva-app.ch/kontakt, .../index.html -> .../"""
+    text = re.sub(re.escape(bd.SITE) + r'((?:[a-z0-9-]+/)*)index\.html', bd.SITE + r'\1', text)
+    return re.sub(re.escape(bd.SITE) + r'((?:[a-z0-9-]+/)*[a-z0-9-]+)\.html', bd.SITE + r'\1', text)
+
 
 # ---------- gemeinsame Teile ----------
 EXTRA_CSS = """
@@ -297,6 +304,8 @@ def main():
         pages[f"ratgeber/{k}.html"] = seiten.artikel_seite(k)
     os.makedirs(os.path.join(OUT, "ratgeber"), exist_ok=True)
     # 404 wird unter jeder Adresse ausgeliefert, darum absolute Pfade
+    # Eine einzige Adresse pro Seite für Google: ohne .html (canonical, og:url, strukturierte Daten, Sitemap)
+    pages = {n: saubere_adressen(d) for n, d in pages.items()}
     pages["404.html"] = re.sub(r'(href|src|action)="(?!https?:|#|mailto:|/)', r'\1="/', pages["404.html"])
     for name, doc in pages.items():
         open(os.path.join(OUT, name), "w").write(doc)
@@ -307,7 +316,7 @@ def main():
         + [(f"ratgeber/{k}.html", "0.8") for k in ARTIKEL] + [("kontakt.html", "0.5"), ("impressum.html", "0.3"), ("datenschutz.html", "0.3")]
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{bd.SITE}{u}</loc><lastmod>{HEUTE}</lastmod><priority>{p}</priority></url>\n" for u, p in urls)
+        + "".join(f"  <url><loc>{saubere_adressen(bd.SITE + u)}</loc><lastmod>{HEUTE}</lastmod><priority>{p}</priority></url>\n" for u, p in urls)
         + "</urlset>\n")
     # Nicht verwendete Bilder und Icons entfernen
     texte = ""
