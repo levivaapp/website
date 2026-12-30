@@ -77,8 +77,7 @@ NAV = [("Bereiche", "#bereiche"), ("So geht es", "#so-geht-es"), ("Preise", "#pr
 
 def jsonld():
     org = {"@context": "https://schema.org", "@type": "Organization", "name": "Leviva",
-           "url": SITE, "logo": SITE + "assets/img/leviva-v2-symbol.svg",
-           "parentOrganization": {"@type": "Organization", "name": "Breitenmoser Appenzeller Fleischspezialitäten AG"}}
+           "url": SITE, "logo": SITE + "assets/img/leviva-v2-symbol.svg"}
     app = {"@context": "https://schema.org", "@type": "MobileApplication", "name": "Leviva",
            "applicationCategory": "HealthApplication", "operatingSystem": "iOS, Android",
            "inLanguage": "de-CH", "description": DESC, "url": SITE,
@@ -254,7 +253,7 @@ def footer(logo="leviva-logo-horizontal"):
 <img src="../assets/img/{logo}.svg" alt="Leviva" width="130" height="30" loading="lazy">
 <p style="margin-top:14px">For a better balance. Kleine Schritte, die bleiben.</p>
 <div class="fl"><a href="#">Impressum</a><a href="#">Datenschutz</a><a href="#">Kontakt</a><a href="#fragen">Fragen</a></div>
-<p class="klein">Leviva ist ein Angebot der Breitenmoser Appenzeller Fleischspezialitäten AG, Appenzell. Leviva ist kein Medizinprodukt und ersetzt keine ärztliche Beratung. Bilder teilweise mit KI erstellt.</p>
+<p class="klein">Leviva kommt aus Appenzell. Leviva ist kein Medizinprodukt und ersetzt keine ärztliche Beratung. Bilder teilweise mit KI erstellt.</p>
 <p class="klein">© 2026 Leviva</p>
 </div></footer>"""
 

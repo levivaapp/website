@@ -163,7 +163,7 @@ def footer(_logo=None, p=""):
 <nav class="fcol" aria-label="Bereiche"><b>Bereiche</b><a href="{p}ernaehrung.html">Ernährung</a><a href="{p}bewegung.html">Bewegung</a><a href="{p}schlaf.html">Schlaf</a><a href="{p}mental.html">Mental</a></nav>
 <nav class="fcol" aria-label="Leviva"><b>Leviva</b><a href="{p}gesundheit.html">Gesundheit</a><a href="{p}coaches.html">Coaches</a><a href="{p}ratgeber/index.html">Ratgeber</a><a href="{p}rechner.html">Rechner</a><a href="{p}kontakt.html">Kontakt</a></nav>
 <nav class="fcol" aria-label="Rechtliches"><b>Rechtliches</b><a href="{p}impressum.html">Impressum</a><a href="{p}datenschutz.html">Datenschutz</a></nav>
-<p class="fklein">© 2026 Leviva, ein Angebot der Breitenmoser Appenzeller Fleischspezialitäten AG, Appenzell. Kein Medizinprodukt, ersetzt keine ärztliche Beratung. Bilder teilweise mit KI erstellt.</p>
+<p class="fklein">© 2026 Leviva, Appenzell. Kein Medizinprodukt, ersetzt keine ärztliche Beratung. Bilder teilweise mit KI erstellt.</p>
 </div></footer>"""
 
 
@@ -333,7 +333,7 @@ def main():
 
     pages = {
         "index.html": build_index(),
-        "impressum.html": seite("Impressum | Leviva", "Impressum von Leviva, einem Angebot der Breitenmoser Appenzeller Fleischspezialitäten AG, Appenzell.", "impressum.html", IMPRESSUM),
+        "impressum.html": seite("Impressum | Leviva", "Impressum von Leviva aus Appenzell: Kontakt und verantwortliche Stelle.", "impressum.html", IMPRESSUM),
         "datenschutz.html": seite("Datenschutzerklärung | Leviva", "Welche Daten leviva-app.ch bearbeitet, wozu und welche Rechte du hast. Keine Cookies, keine Analysedienste.", "datenschutz.html", DATENSCHUTZ),
         "kontakt.html": seite("Kontakt | Leviva", "Schreib dem Team von Leviva: Fragen, Ideen oder Rückmeldungen zur App für Ernährung, Bewegung, Schlaf und Kopf.", "kontakt.html", KONTAKT),
         "warteliste-danke.html": meldung("Danke", "Du bist auf der Warteliste", "<p>Danke. Wir melden uns, sobald Leviva im App Store und bei Google Play erscheint.</p>", "warteliste-danke.html"),

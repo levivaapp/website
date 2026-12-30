@@ -6,8 +6,7 @@ from inhalte import BEREICHE, COACHES, ARTIKEL, SRC
 
 E = html.escape
 SITE = bd.SITE
-ORG = {"@type": "Organization", "name": "Leviva", "url": SITE,
-       "parentOrganization": {"@type": "Organization", "name": "Breitenmoser Appenzeller Fleischspezialitäten AG"}}
+ORG = {"@type": "Organization", "name": "Leviva", "url": SITE}
 
 CSS = """
 .krumen{font-size:.88rem;color:var(--grau);margin:0 0 18px;display:flex;flex-wrap:wrap;gap:6px}
@@ -135,7 +134,7 @@ def coaches_seite():
 <p class="hinweis"><b>Offen gesagt:</b> Roxie und Kilian sind keine echten Personen. Sie sind mit künstlicher Intelligenz erstellt, damit jede Übung im gleichen ruhigen Stil gezeigt werden kann. Was sie zeigen, ist auf sichere Technik ausgerichtet.</p>
 {cs}
 <h2>Wer hinter Leviva steht</h2>
-<p>Leviva entsteht in Appenzell, bei der Breitenmoser Appenzeller Fleischspezialitäten AG. Verantwortlich ist Roman Ehrbar, Mitglied der Geschäftsleitung. Die Idee: eine App, die Gesundheit einfach macht, ohne Druck und ohne Versprechen, die niemand halten kann.</p>
+<p>Leviva entsteht in Appenzell. Verantwortlich ist Roman Ehrbar. Die Idee: eine App, die Gesundheit einfach macht, ohne Druck und ohne Versprechen, die niemand halten kann.</p>
 <h2>Woher die Inhalte kommen</h2>
 <p>Empfehlungen in Leviva stützen sich auf anerkannte Fachstellen und Studien, zum Beispiel die WHO, die Schweizerische Gesellschaft für Ernährung (SGE), das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV), die Europäische Behörde für Lebensmittelsicherheit (EFSA) und die American Academy of Sleep Medicine (AASM). Jede Empfehlung in der App nennt ihre Quelle.</p>
 <p>Leviva ist kein Medizinprodukt. Die App stellt keine Diagnosen und ersetzt keine ärztliche Beratung.</p>
