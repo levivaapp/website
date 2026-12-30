@@ -129,6 +129,7 @@ footer{padding:28px 0 22px;font-size:.88rem;border-top:1px solid var(--linie)}
 .fcol{display:flex;flex-direction:column}
 .fcol b{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--grau);font-weight:600;margin:6px 0 2px}
 footer .fcol a{color:var(--dunkel);text-decoration:none;min-height:34px;display:flex;align-items:center}
+footer .fcol a .ig{margin-right:8px;flex:none}
 footer .fcol a:hover{color:var(--wald);text-decoration:underline}
 .fklein{grid-column:1/-1;margin:14px 0 0;font-size:.76rem;color:var(--grau);line-height:1.5}
 @media(min-width:860px){.fgrid{grid-template-columns:1.4fr 1fr 1fr 1fr}.fmarke{grid-column:auto;flex-direction:column;align-items:flex-start;gap:6px;margin:6px 0 0}}
