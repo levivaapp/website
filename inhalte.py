@@ -117,7 +117,7 @@ COACHES = [
 ARTIKEL = {
     "wie-viele-schritte-am-tag": dict(
         bereich="bewegung", min=3,
-        title="Wie viele Schritte am Tag sind gesund? | Leviva Ratgeber",
+        title="Wie viele Schritte am Tag sind gesund? | Leviva",
         desc="Müssen es 10'000 Schritte sein? Studien zeigen: Schon rund 7000 Schritte am Tag bringen viel. Was die Forschung sagt und wie du mehr Schritte in den Alltag bringst.",
         h1="Wie viele Schritte am Tag sind gesund?",
         kurz="Die 10'000 Schritte sind kein Muss. Eine grosse Auswertung von 57 Studien zeigt: Schon rund 7000 Schritte am Tag senken das Risiko für viele Krankheiten deutlich. Jeder Schritt zählt.",
@@ -130,7 +130,7 @@ ARTIKEL = {
         quellen=["ding", "paluch", "levine", "who"]),
     "nicht-einschlafen-was-hilft": dict(
         bereich="schlaf", min=3,
-        title="Nicht einschlafen können: Was hilft wirklich? | Leviva Ratgeber",
+        title="Nicht einschlafen können: Was hilft wirklich? | Leviva",
         desc="Du liegst wach und der Schlaf kommt nicht? Diese Regeln aus der wirksamsten Behandlung bei Schlaflosigkeit helfen, und so viel Schlaf brauchen Erwachsene.",
         h1="Nicht einschlafen können: Was hilft wirklich?",
         kurz="Nicht gegen den Schlaf kämpfen. Wenn du nach etwa 20 Minuten noch wach bist, steh auf, mach im Halbdunkel etwas Ruhiges und geh erst wieder ins Bett, wenn die Müdigkeit kommt. Am Morgen trotzdem zur gewohnten Zeit aufstehen.",
@@ -143,7 +143,7 @@ ARTIKEL = {
         quellen=["riemann", "drake", "aasm"]),
     "lebensmittelpyramide-schweiz": dict(
         bereich="ernaehrung", min=3,
-        title="Die Schweizer Lebensmittelpyramide einfach erklärt | Leviva Ratgeber",
+        title="Die Schweizer Lebensmittelpyramide einfach erklärt | Leviva",
         desc="Wie viel Gemüse, Getreide und Eiweiss am Tag? Die Schweizer Lebensmittelpyramide einfach erklärt, mit Portionen in Handgrösse statt Abwägen.",
         h1="Die Schweizer Lebensmittelpyramide einfach erklärt",
         kurz="Unten steht, was du am meisten brauchst, oben das, was du geniessen darfst, aber nicht täglich in grossen Mengen. Eine Portion ist meist so gross wie deine Hand, so musst du nichts abwägen.",
@@ -155,7 +155,7 @@ ARTIKEL = {
         quellen=["sge", "blv"]),
     "stress-abbauen-im-alltag": dict(
         bereich="mental", min=2,
-        title="Stress abbauen im Alltag: 5 kleine Dinge, die helfen | Leviva Ratgeber",
+        title="Stress abbauen im Alltag: 5 kleine Dinge, die helfen | Leviva",
         desc="Stress gehört zum Leben. Wichtig ist, dass danach wieder Ruhe kommt. Fünf kleine Dinge, die gut untersucht sind: vom langsamen Atmen bis zur Zeit in der Natur.",
         h1="Stress abbauen im Alltag: 5 kleine Dinge, die helfen",
         kurz="Langsam atmen, raus in die Natur, das Gefühl benennen, sich bewegen und jemandem schreiben. Diese kleinen Dinge sind gut untersucht und passen in jeden Tag.",
@@ -185,7 +185,7 @@ SRC.update({
 ARTIKEL.update({
     "gesund-abnehmen-wie-viel-pro-woche": dict(
         bereich="ernaehrung", min=4,
-        title="Gesund abnehmen: Wie viel pro Woche ist realistisch? | Leviva Ratgeber",
+        title="Gesund abnehmen: Wie viel pro Woche ist realistisch? | Leviva",
         desc="Wie viel Kilo pro Woche oder Monat sind gesund? Etwa 0,5 bis 1 % des Körpergewichts pro Woche. Warum langsamer oft besser ist und wie du dabei Muskeln behältst.",
         h1="Gesund abnehmen: Wie viel pro Woche ist realistisch?",
         kurz="Ein gesundes Tempo sind etwa 0,5 bis 1 % deines Körpergewichts pro Woche. Bei 80 kg sind das rund 0,4 bis 0,8 kg. Wer langsam abnimmt, behält eher seine Muskeln und hält das Gewicht leichter.",
@@ -200,7 +200,7 @@ ARTIKEL.update({
         quellen=["cava", "morton", "hall", "tasali"]),
     "wie-viel-protein-am-tag": dict(
         bereich="ernaehrung", min=3,
-        title="Wie viel Protein brauche ich am Tag? | Leviva Ratgeber",
+        title="Wie viel Protein brauche ich am Tag? | Leviva",
         desc="Wie viel Eiweiss pro Tag und pro kg Körpergewicht? Die EFSA empfiehlt mindestens 0,8 g pro kg. Beim Abnehmen und mit Sport darf es mehr sein. Mit Beispielen aus dem Alltag.",
         h1="Wie viel Protein brauche ich am Tag?",
         kurz="Die EFSA empfiehlt Erwachsenen mindestens 0,8 g Protein pro kg Körpergewicht und Tag. Bei 70 kg sind das rund 56 g. Beim Abnehmen und mit Sport nennen viele Fachleute 1,2 bis 1,6 g pro kg.",
@@ -213,7 +213,7 @@ ARTIKEL.update({
         quellen=["efsa_protein", "westerterp", "cava", "blv"]),
     "gewohnheiten-aendern-wie-lange": dict(
         bereich="mental", min=3,
-        title="Gewohnheiten ändern: Wie lange dauert es wirklich? | Leviva Ratgeber",
+        title="Gewohnheiten ändern: Wie lange dauert es wirklich? | Leviva",
         desc="21 Tage für eine neue Gewohnheit? Eine Studie zeigt: Im Schnitt sind es 66 Tage. Und ein ausgelassener Tag schadet kaum. So bleibst du dran.",
         h1="Gewohnheiten ändern: Wie lange dauert es wirklich?",
         kurz="Nicht 21 Tage, sondern im Schnitt 66. So lange dauerte es in einer Studie, bis ein neues Verhalten automatisch lief, je nach Person 18 bis 254 Tage. Einen Tag auszulassen, schadet kaum.",
@@ -226,7 +226,7 @@ ARTIKEL.update({
         quellen=["lally", "gollwitzer"]),
     "krafttraining-zuhause-ohne-geraete": dict(
         bereich="bewegung", min=3,
-        title="Krafttraining zu Hause ohne Geräte: 5 Übungen für Anfänger | Leviva Ratgeber",
+        title="Krafttraining zu Hause ohne Geräte: 5 Übungen für Anfänger | Leviva",
         desc="Krafttraining geht auch ohne Studio und ohne Geräte. 5 einfache Übungen für Anfängerinnen und Anfänger, wie oft und wie viele Wiederholungen, und warum es sich lohnt.",
         h1="Krafttraining zu Hause ohne Geräte: 5 Übungen für Anfänger",
         kurz="Kniebeugen, Liegestütze an der Wand, Ausfallschritte, Brücke und Unterarmstütz. 2 bis 3 Durchgänge mit je 8 bis 15 Wiederholungen, an mindestens 2 Tagen pro Woche, reichen für den Anfang.",
@@ -239,7 +239,7 @@ ARTIKEL.update({
         quellen=["who", "momma"]),
     "schlaf-und-abnehmen": dict(
         bereich="schlaf", min=3,
-        title="Schlaf und Abnehmen: Warum guter Schlaf hilft | Leviva Ratgeber",
+        title="Schlaf und Abnehmen: Warum guter Schlaf hilft | Leviva",
         desc="Wer schlecht schläft, isst oft mehr. Was Schlafmangel mit Hunger und Gewicht zu tun hat, was Studien zeigen und wie du besser schläfst.",
         h1="Schlaf und Abnehmen: Warum guter Schlaf hilft",
         kurz="Nach zu kurzen Nächten steigt der Hunger, und der Körper verliert beim Abnehmen mehr Muskeln. Wer seinen Schlaf um gut eine Stunde verlängerte, ass in einer Studie im Schnitt rund 270 kcal weniger pro Tag.",
@@ -252,7 +252,7 @@ ARTIKEL.update({
         quellen=["spiegel", "nedeltcheva", "tasali", "aasm"]),
     "kalorien-app-worauf-achten": dict(
         bereich="ernaehrung", min=3,
-        title="Welche Kalorien-App passt zu mir? Darauf solltest du achten | Leviva Ratgeber",
+        title="Welche Kalorien-App passt zu mir? Darauf solltest du achten | Leviva",
         desc="Kalorien zählen mit App: Worauf du bei der Wahl achten solltest, von Schweizer Lebensmitteln über Datenschutz bis zu den Kosten. Eine Checkliste ohne Werbesprüche.",
         h1="Welche Kalorien-App passt zu mir? Darauf solltest du achten",
         kurz="Die beste App ist die, die du auch nach drei Wochen noch nutzt. Achte darauf, dass das Eintragen schnell geht, die Lebensmittel aus deinem Alltag drin sind, deine Daten geschützt sind und du weisst, was gratis ist.",
