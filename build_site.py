@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Baut die Webseite leviva-app.ch aus Entwurf C: alle Seiten, CSS-Datei, robots, sitemap, .htaccess."""
-import os, re, shutil, html, json
+import os, re, shutil, html, json, hashlib
 import build_drafts as bd
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -352,6 +352,9 @@ def main():
     os.makedirs(os.path.join(OUT, "ratgeber"), exist_ok=True)
     # 404 wird unter jeder Adresse ausgeliefert, darum absolute Pfade
     # Eine einzige Adresse pro Seite für Google: ohne .html (canonical, og:url, strukturierte Daten, Sitemap)
+    # Versionsnummer an der CSS-Datei, damit Browser nach jeder Änderung die neue laden
+    v = hashlib.sha256(open(os.path.join(OUT, "assets/css/seite.css"), "rb").read()).hexdigest()[:8]
+    pages = {n: d.replace("assets/css/seite.css", f"assets/css/seite.css?v={v}") for n, d in pages.items()}
     pages = {n: saubere_adressen(d).replace("</body>", leiste(n) + "</body>") for n, d in pages.items()}
     pages["404.html"] = re.sub(r'(href|src|action)="(?!https?:|#|mailto:|/)', r'\1="/', pages["404.html"])
     for name, doc in pages.items():
