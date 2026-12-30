@@ -1,0 +1,50 @@
+# Prüft alle 30 Minuten, ob leviva-app.ch erreichbar ist.
+# Störung: eröffnet ein Issue und weist es Roman zu (GitHub schickt ihm eine Mail). Läuft sie wieder, wird es geschlossen.
+name: Webseite online
+on:
+  schedule:
+    - cron: "13,43 * * * *"
+  workflow_dispatch:
+    inputs:
+      pfad:
+        description: "Nur zum Testen des Alarms: zusätzlicher Pfad, z. B. /gibt-es-nicht"
+        required: false
+        default: ""
+permissions:
+  issues: write
+concurrency: online
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Seiten prüfen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PFAD: ${{ inputs.pfad }}
+        run: |
+          pruefe() {
+            code=$(curl -sS -L -o /tmp/s.html -w '%{http_code}' --max-time 20 "https://leviva-app.ch$1" 2>/tmp/f.txt) || code="keine Verbindung"
+            [ "$code" = 200 ] && grep -q "Leviva" /tmp/s.html
+          }
+          fehler=""
+          for p in / /ratgeber/ /kontakt $PFAD; do
+            ok=""
+            for versuch in 1 2 3; do
+              if pruefe "$p"; then ok=1; break; fi
+              sleep 20
+            done
+            [ -n "$ok" ] || fehler="$fehler- https://leviva-app.ch$p: $code"$'\n'
+          done
+          offen=$(gh issue list --state open --search 'in:title "leviva-app.ch ist nicht erreichbar"' --json number --jq '.[0].number // empty')
+          if [ -n "$fehler" ]; then
+            echo "$fehler"
+            if [ -z "$offen" ]; then
+              gh issue create --title "leviva-app.ch ist nicht erreichbar" --assignee RomanEhrbar \
+                --body "Drei Versuche sind fehlgeschlagen:"$'\n\n'"$fehler"$'\n'"Dieses Issue schliesst sich von selbst, sobald die Seite wieder läuft."
+            fi
+          else
+            echo "Alles erreichbar."
+            if [ -n "$offen" ]; then gh issue close "$offen" --comment "leviva-app.ch läuft wieder."; fi
+          fi
