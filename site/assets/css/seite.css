@@ -203,3 +203,7 @@ form.rechner input[type=number],form.rechner select{font:inherit;font-size:16px;
 .gesh img{flex:none}.gesh b{display:block;color:#2F6F74;margin-bottom:4px}
 .gesh span::after{content:" \2192";color:#2F6F74;font-weight:600}
 .gesh:hover{outline:1.5px solid #4E9A9F}
+
+.ueber-foto{width:100%;height:auto;border-radius:18px;margin:8px 0 28px;display:block}
+.ueber-punkte{list-style:none;padding:0;margin:0 0 8px;display:grid;gap:12px}
+.ueber-punkte li{background:#fff;border:1px solid rgba(30,42,31,.08);border-radius:14px;padding:14px 16px}
