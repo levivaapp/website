@@ -17,6 +17,19 @@ def saubere_adressen(text):
 
 # ---------- gemeinsame Teile ----------
 EXTRA_CSS = """
+.tbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#fff;border-top:1px solid var(--linie);padding:0 6px env(safe-area-inset-bottom)}
+.tbar>a,.tbar summary{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:60px;font-size:.72rem;font-weight:500;line-height:1.2;color:var(--grau);text-decoration:none;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
+.tbar summary::-webkit-details-marker{display:none}
+.tbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;box-sizing:content-box;padding:3px 14px;border-radius:99px}
+.tbar .an,.tbar details[open] summary{color:var(--wald);font-weight:600}
+.tbar .an svg,.tbar details[open] summary svg{background:var(--salbei)}
+.tbar a:focus-visible,.tbar summary:focus-visible{outline:2px solid var(--wald);outline-offset:-4px;border-radius:12px}
+.tblatt{position:absolute;left:0;right:0;bottom:100%;background:#fff;border-top:1px solid var(--linie);border-radius:24px 24px 0 0;box-shadow:0 -12px 32px rgba(30,42,31,.14);padding:14px 20px 12px;display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
+.tblatt a{display:flex;align-items:center;min-height:48px;color:var(--dunkel);text-decoration:none;border-bottom:1px solid var(--linie);font-size:1rem}
+.tblatt a:nth-last-child(-n+2){border-bottom:0}
+@media(max-width:859.98px){footer{padding-bottom:calc(150px + env(safe-area-inset-bottom))!important}html{scroll-padding-bottom:80px}#nl-badge-frame{bottom:calc(64px + env(safe-area-inset-bottom))!important}}
+@media(min-width:860px){.tbar{display:none}}
+@media print{.tbar{display:none}}
 .einfach{background:var(--leinen)}
 .schmal{max-width:760px}
 .seite{padding:40px 0 72px;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
@@ -108,6 +121,39 @@ def header(p=""):
 <nav aria-label="Hauptnavigation">{"".join(f'<a href="{p}{h}">{t}</a>' for t, h in NAV)}</nav>
 <a class="btn btn-p" href="{p}index.html#warteliste">Warteliste</a>
 </div></header>"""
+
+
+# Leiste unten auf dem Handy, wie in einer App
+TABS = [
+    ("Start", "index.html", '<path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/>'),
+    ("Bereiche", "index.html#bereiche", '<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>'),
+    ("Ratgeber", "ratgeber/index.html", '<path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z"/><path d="M12 6.5v13"/>'),
+    ("Rechner", "rechner.html", '<rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 7.5h6"/><path d="M9 12.5h.01M12 12.5h.01M15 12.5h.01M9 16.5h.01M12 16.5h.01M15 16.5h.01"/>'),
+]
+MEHR = [("Coaches", "coaches.html"), ("Gesundheit", "gesundheit.html"), ("Preise", "index.html#preise"), ("Fragen", "index.html#fragen"), ("Warteliste", "index.html#warteliste"), ("Kontakt", "kontakt.html"), ("Impressum", "impressum.html"), ("Datenschutz", "datenschutz.html")]
+TAB_SCRIPT = """<script>
+{
+  const m = document.querySelector('.tbar details');
+  document.addEventListener('click', (e) => { if (m.open && (!m.contains(e.target) || e.target.closest('.tblatt a'))) m.open = false; });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+}
+</script>"""
+
+
+def leiste(name):
+    from inhalte import BEREICHE
+    p = "../" * name.count("/")
+    if name == "index.html": an = "Start"
+    elif name.startswith("ratgeber/"): an = "Ratgeber"
+    elif name == "rechner.html": an = "Rechner"
+    elif name[:-5] in BEREICHE: an = "Bereiche"
+    elif name in [h for _, h in MEHR]: an = "Mehr"
+    else: an = ""
+    tabs = "".join(f'<a href="{p}{h}"{" class=an" if t == an else ""}{" aria-current=page" if h == name else ""}><svg viewBox="0 0 24 24" aria-hidden="true">{i}</svg>{t}</a>' for t, h, i in TABS)
+    mehr = "".join(f'<a href="{p}{h}"{" aria-current=page" if h == name else ""}>{t}</a>' for t, h in MEHR)
+    return f"""<nav class="tbar" aria-label="Schnellzugriff">{tabs}<details><summary{" class=an" if an == "Mehr" else ""}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Mehr</summary><div class="tblatt">{mehr}</div></details></nav>
+{TAB_SCRIPT}
+"""
 
 
 def footer(_logo=None, p=""):
@@ -306,7 +352,7 @@ def main():
     os.makedirs(os.path.join(OUT, "ratgeber"), exist_ok=True)
     # 404 wird unter jeder Adresse ausgeliefert, darum absolute Pfade
     # Eine einzige Adresse pro Seite für Google: ohne .html (canonical, og:url, strukturierte Daten, Sitemap)
-    pages = {n: saubere_adressen(d) for n, d in pages.items()}
+    pages = {n: saubere_adressen(d).replace("</body>", leiste(n) + "</body>") for n, d in pages.items()}
     pages["404.html"] = re.sub(r'(href|src|action)="(?!https?:|#|mailto:|/)', r'\1="/', pages["404.html"])
     for name, doc in pages.items():
         open(os.path.join(OUT, name), "w").write(doc)
