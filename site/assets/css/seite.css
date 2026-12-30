@@ -92,6 +92,19 @@ header.top{background:rgba(255,255,255,.9);border-bottom:1px solid var(--linie)}
 .schluss form{margin-inline:auto;justify-content:center}.schluss .btn-p{background:var(--mint);border-color:var(--mint);color:var(--dunkel)}.schluss .klein{color:#C9D2CA}.schluss a{color:var(--mint)}
 footer{background:var(--leinen)}
 
+.tbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#fff;border-top:1px solid var(--linie);padding:0 6px env(safe-area-inset-bottom)}
+.tbar>a,.tbar summary{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:60px;font-size:.72rem;font-weight:500;line-height:1.2;color:var(--grau);text-decoration:none;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
+.tbar summary::-webkit-details-marker{display:none}
+.tbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;box-sizing:content-box;padding:3px 14px;border-radius:99px}
+.tbar .an,.tbar details[open] summary{color:var(--wald);font-weight:600}
+.tbar .an svg,.tbar details[open] summary svg{background:var(--salbei)}
+.tbar a:focus-visible,.tbar summary:focus-visible{outline:2px solid var(--wald);outline-offset:-4px;border-radius:12px}
+.tblatt{position:absolute;left:0;right:0;bottom:100%;background:#fff;border-top:1px solid var(--linie);border-radius:24px 24px 0 0;box-shadow:0 -12px 32px rgba(30,42,31,.14);padding:14px 20px 12px;display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
+.tblatt a{display:flex;align-items:center;min-height:48px;color:var(--dunkel);text-decoration:none;border-bottom:1px solid var(--linie);font-size:1rem}
+.tblatt a:nth-last-child(-n+2){border-bottom:0}
+@media(max-width:859.98px){footer{padding-bottom:calc(150px + env(safe-area-inset-bottom))!important}html{scroll-padding-bottom:80px}#nl-badge-frame{bottom:calc(64px + env(safe-area-inset-bottom))!important}}
+@media(min-width:860px){.tbar{display:none}}
+@media print{.tbar{display:none}}
 .einfach{background:var(--leinen)}
 .schmal{max-width:760px}
 .seite{padding:40px 0 72px;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
