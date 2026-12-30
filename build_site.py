@@ -220,52 +220,45 @@ Kontaktformular: <a href="kontakt.html">leviva-app.ch/kontakt</a></p>
 
 DATENSCHUTZ = """<span class="rubrik">Rechtliches</span>
 <h1>Datenschutzerklärung für leviva-app.ch</h1>
-<p class="hinweis"><b>Entwurf zur rechtlichen Prüfung.</b> Dieser Text ist noch nicht freigegeben und muss vor dem Start von einer Fachperson geprüft werden.</p>
 <p>Stand: 30. Dezember 2026</p>
-<p>Hier steht, welche Personendaten wir auf dieser Webseite bearbeiten, wozu und welche Rechte du hast. Sie gilt für die Webseite leviva-app.ch. Für die App Leviva gibt es eine eigene Datenschutzerklärung, die wir mit dem Start der App veröffentlichen.</p>
-<p>Wir richten uns nach dem Schweizer Datenschutzgesetz (DSG) und, soweit anwendbar, nach der Datenschutz-Grundverordnung der EU (DSGVO).</p>
+<p>Hier steht kurz und verständlich, welche Personendaten wir auf dieser Webseite bearbeiten, wozu, an wen sie gehen und welche Rechte du hast. Wir halten uns an das Schweizer Datenschutzgesetz (DSG). Für Besucherinnen und Besucher aus der EU gilt zusätzlich die Datenschutz-Grundverordnung (DSGVO). Für die App Leviva veröffentlichen wir zum Start eine eigene Datenschutzerklärung.</p>
 
 <h2>1. Verantwortlich</h2>
 <address>Breitenmoser Appenzeller Fleischspezialitäten AG<br>Sägehüslistrasse 13, 9050 Appenzell Steinegg, Schweiz<br>
 E-Mail: <a href="mailto:info@leviva-app.ch">info@leviva-app.ch</a></address>
-<p>Ansprechperson für Fragen zum Datenschutz: Roman Ehrbar.</p>
+<p>Ansprechperson für den Datenschutz: Roman Ehrbar.</p>
 
-<h2>2. Was wir nicht tun</h2>
+<h2>2. Kurz gesagt</h2>
 <ul>
-<li>Wir setzen auf dieser Webseite keine Cookies.</li>
-<li>Wir nutzen keine Werbe- oder Analysedienste wie Google Analytics.</li>
-<li>Wir binden keine fremden Inhalte ein, etwa Karten, Videos oder Schriften von Google. Die Schrift Inter wird zusammen mit der Webseite ausgeliefert.</li>
+<li>Keine Cookies, keine Werbung, keine Analysedienste wie Google Analytics.</li>
+<li>Keine eingebundenen Inhalte von Dritten, etwa von Google. Auch die Schrift kommt von unserer eigenen Webseite.</li>
+<li>Wir verkaufen keine Daten und geben sie nicht für Werbung weiter.</li>
 </ul>
-<p>Unser Hoster Netlify blendet unten auf der Seite ein Logo ein. Wenn du es ausblendest, merkt sich dein Browser diese Wahl. Es werden dabei keine Daten übermittelt.</p>
 
-<h2>3. Hosting und Server-Protokolle</h2>
-<p>Die Webseite liegt bei Netlify, Inc. in den USA. Netlify ist nach dem EU-US und dem Swiss-US Data Privacy Framework zertifiziert. Damit gilt für die Übermittlung in die USA ein angemessener Datenschutz nach DSG und DSGVO. Die Bedingungen von Netlify enthalten einen Vertrag über die Auftragsbearbeitung.</p>
-<p>Bei jedem Aufruf speichert der Server automatisch technische Angaben, zum Beispiel IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Das braucht es, damit die Webseite sicher und zuverlässig läuft. Die Protokolle werden nach kurzer Zeit gelöscht. Rechtsgrundlage nach DSGVO ist unser berechtigtes Interesse (Art. 6 Abs. 1 lit. f).</p>
+<h2>3. Besuch der Webseite</h2>
+<p>Bei jedem Aufruf speichert der Server technische Angaben wie IP-Adresse, Zeitpunkt, aufgerufene Seite und Browser. Das braucht es für einen sicheren und zuverlässigen Betrieb. Die Angaben werden nach kurzer Zeit automatisch gelöscht.</p>
 
 <h2 id="warteliste">4. Warteliste</h2>
-<p>Wenn du dich auf die Warteliste einträgst, speichern wir deine E-Mail-Adresse und den Zeitpunkt der Anmeldung.</p>
-<ul>
-<li><b>Zweck:</b> Wir schicken dir eine E-Mail, sobald Leviva im App Store und bei Google Play erscheint. Andere E-Mails schicken wir dir nicht.</li>
-<li><b>Rechtsgrundlage:</b> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du kannst sie jederzeit widerrufen, mit einer Nachricht an info@leviva-app.ch.</li>
-<li><b>Speicherdauer:</b> bis zum Start von Leviva, danach löschen wir die Liste. Wenn du dich vorher abmeldest, löschen wir deine Adresse sofort.</li>
-<li><b>Ort:</b> Die Einträge speichert Netlify für uns (Netlify Forms, siehe Ziffer 3). Zusätzlich bekommen wir eine Benachrichtigung an info@leviva-app.ch. Netlify prüft die Einträge automatisch auf Spam und kann dafür technische Angaben wie die IP-Adresse bearbeiten. Wir nutzen keinen Newsletter-Dienst.</li>
-</ul>
+<p>Trägst du dich ein, speichern wir deine E-Mail-Adresse und den Zeitpunkt. Wir schreiben dir nur, wenn Leviva im App Store und bei Google Play erscheint. Danach löschen wir die Liste. Du kannst dich jederzeit mit einer Nachricht an info@leviva-app.ch austragen, dann löschen wir deine Adresse sofort.</p>
 
 <h2>5. Kontaktformular und E-Mail</h2>
-<p>Wenn du uns über das Kontaktformular oder per E-Mail schreibst, bearbeiten wir deinen Namen, deine E-Mail-Adresse und deine Nachricht, um dir zu antworten. Das Formular wird über Netlify Forms übermittelt und dort gespeichert, und wir bekommen die Nachricht per E-Mail an info@leviva-app.ch. Wir löschen die Nachrichten bei Netlify und im Postfach, wenn deine Anfrage erledigt ist, ausser wir müssen sie von Gesetzes wegen aufbewahren. Rechtsgrundlage ist unser berechtigtes Interesse, deine Anfrage zu beantworten, oder die Vorbereitung eines Vertrags (Art. 6 Abs. 1 lit. b und f DSGVO).</p>
+<p>Schreibst du uns, bearbeiten wir Name, E-Mail-Adresse und Nachricht, um dir zu antworten. Ist deine Anfrage erledigt, löschen wir die Nachricht, ausser das Gesetz verlangt eine Aufbewahrung.</p>
 
-<h2>6. Weitergabe</h2>
-<p>Wir verkaufen keine Personendaten und geben sie nicht für Werbung weiter. Empfänger sind nur unsere Dienstleister, die uns beim Betrieb helfen, hier Netlify (USA) für Webseite und Formulare und Infomaniak Network SA (Genf, Schweiz) für E-Mail. Sie bearbeiten die Daten nur in unserem Auftrag.</p>
+<h2>6. Dienstleister und Bekanntgabe ins Ausland</h2>
+<p>Für den Betrieb arbeiten wir mit zwei Dienstleistern, die Daten nur in unserem Auftrag bearbeiten:</p>
+<ul>
+<li><b>Netlify, Inc. (USA):</b> Webseite, Server-Protokolle und Formulare (Warteliste, Kontakt). Netlify ist nach dem Swiss-US und dem EU-US Data Privacy Framework zertifiziert. Die USA gelten damit für diese Datenbekanntgabe als Land mit angemessenem Datenschutz.</li>
+<li><b>Infomaniak Network SA (Genf, Schweiz):</b> E-Mail.</li>
+</ul>
 
 <h2>7. Deine Rechte</h2>
-<p>Du kannst Auskunft über deine Daten verlangen, sie berichtigen oder löschen lassen, die Bearbeitung einschränken, eine Kopie erhalten und einer Bearbeitung widersprechen. Schreib uns dafür an info@leviva-app.ch.</p>
-<p>Du kannst dich auch bei einer Aufsichtsbehörde beschweren. In der Schweiz ist das der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB), in der EU die Behörde deines Wohnsitzlandes.</p>
+<p>Du kannst jederzeit Auskunft über deine Daten verlangen und sie berichtigen oder löschen lassen. Du kannst einer Bearbeitung widersprechen und eine Kopie deiner Daten verlangen. Eine Nachricht an info@leviva-app.ch genügt. Bist du mit unserer Antwort nicht zufrieden, kannst du dich an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) wenden. In der EU ist die Aufsichtsbehörde deines Wohnlandes zuständig.</p>
 
 <h2>8. Sicherheit</h2>
-<p>Die Webseite ist verschlüsselt (HTTPS). Die Formulardaten sind nur für uns im geschützten Bereich von Netlify einsehbar.</p>
+<p>Die Verbindung zur Webseite ist verschlüsselt (HTTPS). Die Formulardaten sehen nur wir, im geschützten Bereich von Netlify.</p>
 
 <h2>9. Änderungen</h2>
-<p>Wir passen diese Datenschutzerklärung an, wenn sich die Webseite oder das Recht ändert. Es gilt die Fassung, die hier veröffentlicht ist.</p>"""
+<p>Ändert sich die Webseite oder das Recht, passen wir diese Erklärung an. Es gilt die Fassung auf dieser Seite.</p>"""
 
 KONTAKT = """<span class="rubrik">Kontakt</span>
 <h1>Schreib uns</h1>

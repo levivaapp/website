@@ -110,7 +110,7 @@ BEREICHE = {
 COACHES = [
     dict(name="Roxie", bild="coach-roxie", aktion="coach-hanteln-laecheln", alt="Roxie im salbeigrünen Shirt mit zwei Kurzhanteln",
          text="Roxie zeigt dir die Übungen für Kraft, Beweglichkeit und Yoga. Ruhig, Schritt für Schritt und so, dass du es zu Hause nachmachen kannst."),
-    dict(name="Kilian", bild="coach-kilian", aktion="coach-kilian-bizeps", alt="Kilian im salbeigrünen Shirt beim Bizeps-Curl mit Kurzhanteln",
+    dict(name="Kilian", bild="coach-kilian", aktion="coach-kilian-oben", alt="Kilian im salbeigrünen Shirt, lächelnd",
          text="Kilian zeigt dir die Übungen für Kraft und das Training mit Hanteln. Sauber, in ruhigem Tempo und mit Blick auf die richtige Technik."),
 ]
 
