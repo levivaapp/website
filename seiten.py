@@ -435,7 +435,7 @@ def ueber_uns_seite():
 <p class="lead">Leviva ist eine Gesundheits-App aus der Schweiz, die Ernährung, Bewegung, Schlaf und mentale Balance an einem Ort zusammenbringt. Entstanden ist sie aus einer persönlichen Suche nach einer App, die gesundes Leben als Ganzes versteht.</p>
 <img class="ueber-foto" src="assets/img/roman-ehrbar.webp" alt="Roman Ehrbar, Gründer der Gesundheits-App Leviva" width="1200" height="800">
 <h2>Der Gründer: Roman Ehrbar</h2>
-<p>Ich bin Roman Ehrbar, Gründer von Leviva. Sport begleitet mich schon immer: Sieben Jahre habe ich Fussball gespielt, über fünfzehn Jahre Handball. Aus dem Sport weiss ich, wie eng Training, Ernährung, Erholung und Kopf zusammenhängen. Wer in einem Bereich weiterkommen will, braucht alle vier.</p>
+<p>Ich bin Roman Ehrbar, Gründer von Leviva. Sport begleitet mich mein ganzes Leben, vor allem Fussball und Handball. Aus dem Sport weiss ich, wie eng Training, Ernährung, Erholung und Kopf zusammenhängen. Wer in einem Bereich weiterkommen will, braucht alle vier.</p>
 <h2>Warum es Leviva braucht</h2>
 <p>Über die Jahre habe ich viele Apps zum Kalorienzählen und Ernährungstracking ausprobiert. Überzeugt hat mich keine. Die meisten konzentrieren sich nur auf das Essen, während Bewegung, Schlaf und mentale Gesundheit in separaten Apps landen. Dabei entsteht ein gesundes, ausgewogenes Leben genau dort, wo diese Bereiche ineinandergreifen.</p>
 <p>Aus diesem Gedanken ist Leviva entstanden: eine ganzheitliche App, die alle vier Bereiche verbindet und dich jeden Tag ein Stück weiterbringt.</p>
