@@ -6,7 +6,7 @@ from inhalte import BEREICHE, COACHES, ARTIKEL, SRC
 
 E = html.escape
 SITE = bd.SITE
-ORG = {"@type": "Organization", "name": "Leviva", "url": SITE}
+ORG = {"@type": "Organization", "name": "Leviva", "url": SITE, "sameAs": ["https://www.instagram.com/leviva_app/"]}
 
 CSS = """
 .krumen{font-size:.88rem;color:var(--grau);margin:0 0 18px;display:flex;flex-wrap:wrap;gap:6px}
@@ -134,7 +134,7 @@ def coaches_seite():
 <p class="hinweis"><b>Offen gesagt:</b> Roxie und Kilian sind keine echten Personen. Sie sind mit künstlicher Intelligenz erstellt, damit jede Übung im gleichen ruhigen Stil gezeigt werden kann. Was sie zeigen, ist auf sichere Technik ausgerichtet.</p>
 {cs}
 <h2>Wer hinter Leviva steht</h2>
-<p>Leviva entsteht in Appenzell. Verantwortlich ist Roman Ehrbar. Die Idee: eine App, die Gesundheit einfach macht, ohne Druck und ohne Versprechen, die niemand halten kann.</p>
+<p>Leviva entsteht in Appenzell. Warum es die App gibt und wer sie baut, erzählt Roman Ehrbar auf der Seite <a href="ueber-uns.html">Über uns</a>.</p>
 <h2>Woher die Inhalte kommen</h2>
 <p>Empfehlungen in Leviva stützen sich auf anerkannte Fachstellen und Studien, zum Beispiel die WHO, die Schweizerische Gesellschaft für Ernährung (SGE), das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV), die Europäische Behörde für Lebensmittelsicherheit (EFSA) und die American Academy of Sleep Medicine (AASM). Jede Empfehlung in der App nennt ihre Quelle.</p>
 <p>Leviva ist kein Medizinprodukt. Die App stellt keine Diagnosen und ersetzt keine ärztliche Beratung.</p>
@@ -417,3 +417,37 @@ CSS += """
 .gesh span::after{content:" \\2192";color:#2F6F74;font-weight:600}
 .gesh:hover{outline:1.5px solid #4E9A9F}
 """
+
+
+CSS += """
+.ueber-foto{width:100%;height:auto;border-radius:18px;margin:8px 0 28px;display:block}
+.ueber-punkte{list-style:none;padding:0;margin:0 0 8px;display:grid;gap:12px}
+.ueber-punkte li{background:#fff;border:1px solid rgba(30,42,31,.08);border-radius:14px;padding:14px 16px}
+"""
+
+
+def ueber_uns_seite():
+    p = ""
+    kr, krld = crumbs([("Startseite", "index.html"), ("Über uns", None)], p)
+    body = f"""{kr}
+<span class="rubrik">Über uns</span>
+<h1>Über uns: wer hinter Leviva steht</h1>
+<p class="lead">Leviva ist aus einer einfachen Frage entstanden: Warum gibt es keine App, die gesundes Leben als Ganzes sieht?</p>
+<img class="ueber-foto" src="assets/img/roman-ehrbar.webp" alt="Roman Ehrbar, Gründer von Leviva" width="1200" height="800">
+<h2>Hallo, ich bin Roman</h2>
+<p>Ich bin Roman Ehrbar und habe Leviva gegründet. Sport begleitet mich schon mein ganzes Leben: Fussball habe ich 7 Jahre gespielt, Handball über 15 Jahre.</p>
+<h2>Warum ich Leviva baue</h2>
+<p>Ich habe viele Apps zum Tracken der Ernährung ausprobiert. Wirklich zufrieden war ich mit keiner. Denn gesund leben heisst nicht nur richtig essen. Es geht um vier Bereiche, die zusammengehören: Ernährung, Bewegung, Schlaf und Erholung sowie Mental. So kam die Idee für eine App, in der alles zusammenkommt.</p>
+<h2>Was mir wichtig ist</h2>
+<ul class="ueber-punkte">
+<li><b>Einfach.</b> Eintragen soll so leicht gehen, dass man Leviva auch nach Jahren noch gerne nutzt.</li>
+<li><b>Praktisch im Alltag.</b> Schon beim Einkaufen hilft die Einkaufsliste, gesunde Lebensmittel zu wählen.</li>
+<li><b>Günstig und mit wenig Aufwand.</b> Mit kleinen Schritten zu einem gesunden und ausgeglichenen Leben.</li>
+</ul>
+<h2>Ein Traum seit der Jugend</h2>
+<p>Eine eigene App zu entwickeln, war schon als Jugendlicher mein Traum. Mit Leviva wird er wahr.</p>
+<h2>Bleib in Kontakt</h2>
+<p>Folge Leviva auf <a href="https://www.instagram.com/leviva_app/" rel="noopener">Instagram</a> oder schreib mir über das <a href="kontakt.html">Kontaktformular</a>.</p>
+{cta(p)}"""
+    extra = ld_tags(krld)
+    return bs.seite("Über uns: Roman Ehrbar und die Idee hinter Leviva", "Warum es Leviva gibt: Roman Ehrbar erzählt, wie aus vielen ausprobierten Ernährungs-Apps die Idee für eine App mit allen vier Bereichen entstand.", "ueber-uns.html", body, p=p, extra=extra)

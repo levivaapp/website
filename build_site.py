@@ -161,7 +161,7 @@ def footer(_logo=None, p=""):
 <div class="fmarke"><img src="{p}assets/img/leviva-logo-horizontal.svg" alt="Leviva" width="110" height="25" loading="lazy">
 <p>For a better balance.</p></div>
 <nav class="fcol" aria-label="Bereiche"><b>Bereiche</b><a href="{p}ernaehrung.html">Ernährung</a><a href="{p}bewegung.html">Bewegung</a><a href="{p}schlaf.html">Schlaf</a><a href="{p}mental.html">Mental</a></nav>
-<nav class="fcol" aria-label="Leviva"><b>Leviva</b><a href="{p}gesundheit.html">Gesundheit</a><a href="{p}coaches.html">Coaches</a><a href="{p}ratgeber/index.html">Ratgeber</a><a href="{p}rechner.html">Rechner</a><a href="{p}kontakt.html">Kontakt</a></nav>
+<nav class="fcol" aria-label="Leviva"><b>Leviva</b><a href="{p}gesundheit.html">Gesundheit</a><a href="{p}coaches.html">Coaches</a><a href="{p}ratgeber/index.html">Ratgeber</a><a href="{p}rechner.html">Rechner</a><a href="{p}ueber-uns.html">Über uns</a><a href="{p}kontakt.html">Kontakt</a><a href="https://www.instagram.com/leviva_app/" rel="noopener">Instagram</a></nav>
 <nav class="fcol" aria-label="Rechtliches"><b>Rechtliches</b><a href="{p}impressum.html">Impressum</a><a href="{p}datenschutz.html">Datenschutz</a></nav>
 <p class="fklein">© 2026 Leviva, Appenzell. Kein Medizinprodukt, ersetzt keine ärztliche Beratung. Bilder teilweise mit KI erstellt.</p>
 </div></footer>"""
@@ -338,6 +338,7 @@ def main():
     for k in BEREICHE:
         pages[f"{k}.html"] = seiten.bereich_seite(k)
     pages["coaches.html"] = seiten.coaches_seite()
+    pages["ueber-uns.html"] = seiten.ueber_uns_seite()
     pages["rechner.html"] = seiten.rechner_seite()
     pages["ratgeber/index.html"] = seiten.ratgeber_index()
     for k in ARTIKEL:
@@ -355,7 +356,7 @@ def main():
 
     open(os.path.join(OUT, "robots.txt"), "w").write(
         "User-agent: *\nAllow: /\n\nSitemap: https://leviva-app.ch/sitemap.xml\n")
-    urls = [("", "1.0")] + [(f"{k}.html", "0.9") for k in BEREICHE] + [("coaches.html", "0.7"), ("rechner.html", "0.8"), ("ratgeber/index.html", "0.8")] \
+    urls = [("", "1.0")] + [(f"{k}.html", "0.9") for k in BEREICHE] + [("coaches.html", "0.7"), ("ueber-uns.html", "0.6"), ("rechner.html", "0.8"), ("ratgeber/index.html", "0.8")] \
         + [(f"ratgeber/{k}.html", "0.8") for k in ARTIKEL] + [("kontakt.html", "0.5"), ("impressum.html", "0.3"), ("datenschutz.html", "0.3")]
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
