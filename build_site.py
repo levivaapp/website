@@ -54,6 +54,7 @@ footer{padding:28px 0 22px;font-size:.88rem;border-top:1px solid var(--linie)}
 .fcol{display:flex;flex-direction:column}
 .fcol b{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--grau);font-weight:600;margin:6px 0 2px}
 footer .fcol a{color:var(--dunkel);text-decoration:none;min-height:34px;display:flex;align-items:center}
+footer .fcol a .ig{margin-right:8px;flex:none}
 footer .fcol a:hover{color:var(--wald);text-decoration:underline}
 .fklein{grid-column:1/-1;margin:14px 0 0;font-size:.76rem;color:var(--grau);line-height:1.5}
 @media(min-width:860px){.fgrid{grid-template-columns:1.4fr 1fr 1fr 1fr}.fmarke{grid-column:auto;flex-direction:column;align-items:flex-start;gap:6px;margin:6px 0 0}}
@@ -61,7 +62,7 @@ form.wl input{min-width:0;width:100%}
 .seite address a{display:inline-block;padding:4px 0}
 """
 
-NAV = [("Bereiche", "index.html#bereiche"), ("Coaches", "coaches.html"), ("Ratgeber", "ratgeber/index.html"), ("Preise", "index.html#preise"), ("Fragen", "index.html#fragen")]
+NAV = [("Bereiche", "index.html#bereiche"), ("Coaches", "coaches.html"), ("Ratgeber", "ratgeber/index.html"), ("Preise", "index.html#preise"), ("Über uns", "ueber-uns.html")]
 
 SCRIPT = """<script>
 {
@@ -130,7 +131,7 @@ TABS = [
     ("Ratgeber", "ratgeber/index.html", '<path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z"/><path d="M12 6.5v13"/>'),
     ("Rechner", "rechner.html", '<rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 7.5h6"/><path d="M9 12.5h.01M12 12.5h.01M15 12.5h.01M9 16.5h.01M12 16.5h.01M15 16.5h.01"/>'),
 ]
-MEHR = [("Coaches", "coaches.html"), ("Gesundheit", "gesundheit.html"), ("Preise", "index.html#preise"), ("Fragen", "index.html#fragen"), ("Warteliste", "index.html#warteliste"), ("Kontakt", "kontakt.html"), ("Impressum", "impressum.html"), ("Datenschutz", "datenschutz.html")]
+MEHR = [("Coaches", "coaches.html"), ("Gesundheit", "gesundheit.html"), ("Über uns", "ueber-uns.html"), ("Preise", "index.html#preise"), ("Fragen", "index.html#fragen"), ("Warteliste", "index.html#warteliste"), ("Kontakt", "kontakt.html"), ("Impressum", "impressum.html"), ("Datenschutz", "datenschutz.html")]
 TAB_SCRIPT = """<script>
 {
   const m = document.querySelector('.tbar details');
@@ -161,7 +162,7 @@ def footer(_logo=None, p=""):
 <div class="fmarke"><img src="{p}assets/img/leviva-logo-horizontal.svg" alt="Leviva" width="110" height="25" loading="lazy">
 <p>For a better balance.</p></div>
 <nav class="fcol" aria-label="Bereiche"><b>Bereiche</b><a href="{p}ernaehrung.html">Ernährung</a><a href="{p}bewegung.html">Bewegung</a><a href="{p}schlaf.html">Schlaf</a><a href="{p}mental.html">Mental</a></nav>
-<nav class="fcol" aria-label="Leviva"><b>Leviva</b><a href="{p}gesundheit.html">Gesundheit</a><a href="{p}coaches.html">Coaches</a><a href="{p}ratgeber/index.html">Ratgeber</a><a href="{p}rechner.html">Rechner</a><a href="{p}ueber-uns.html">Über uns</a><a href="{p}kontakt.html">Kontakt</a><a href="https://www.instagram.com/leviva_app/" rel="noopener">Instagram</a></nav>
+<nav class="fcol" aria-label="Leviva"><b>Leviva</b><a href="{p}gesundheit.html">Gesundheit</a><a href="{p}coaches.html">Coaches</a><a href="{p}ratgeber/index.html">Ratgeber</a><a href="{p}rechner.html">Rechner</a><a href="{p}ueber-uns.html">Über uns</a><a href="{p}kontakt.html">Kontakt</a><a href="https://www.instagram.com/leviva_app/" rel="noopener" aria-label="Leviva auf Instagram"><svg class="ig" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg>Instagram</a></nav>
 <nav class="fcol" aria-label="Rechtliches"><b>Rechtliches</b><a href="{p}impressum.html">Impressum</a><a href="{p}datenschutz.html">Datenschutz</a></nav>
 <p class="fklein">© 2026 Leviva, Appenzell. Kein Medizinprodukt, ersetzt keine ärztliche Beratung. Bilder teilweise mit KI erstellt.</p>
 </div></footer>"""
