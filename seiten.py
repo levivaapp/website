@@ -431,23 +431,25 @@ def ueber_uns_seite():
     kr, krld = crumbs([("Startseite", "index.html"), ("Über uns", None)], p)
     body = f"""{kr}
 <span class="rubrik">Über uns</span>
-<h1>Über uns: wer hinter Leviva steht</h1>
-<p class="lead">Leviva ist aus einer einfachen Frage entstanden: Warum gibt es keine App, die gesundes Leben als Ganzes sieht?</p>
-<img class="ueber-foto" src="assets/img/roman-ehrbar.webp" alt="Roman Ehrbar, Gründer von Leviva" width="1200" height="800">
-<h2>Hallo, ich bin Roman</h2>
-<p>Ich bin Roman Ehrbar und habe Leviva gegründet. Sport begleitet mich schon mein ganzes Leben: Fussball habe ich 7 Jahre gespielt, Handball über 15 Jahre.</p>
-<h2>Warum ich Leviva baue</h2>
-<p>Ich habe viele Apps zum Tracken der Ernährung ausprobiert. Wirklich zufrieden war ich mit keiner. Denn gesund leben heisst nicht nur richtig essen. Es geht um vier Bereiche, die zusammengehören: Ernährung, Bewegung, Schlaf und Erholung sowie Mental. So kam die Idee für eine App, in der alles zusammenkommt.</p>
-<h2>Was mir wichtig ist</h2>
+<h1>Über Leviva: die Geschichte hinter der Gesundheits-App</h1>
+<p class="lead">Leviva ist eine Gesundheits-App aus der Schweiz, die Ernährung, Bewegung, Schlaf und mentale Balance an einem Ort zusammenbringt. Entstanden ist sie aus einer persönlichen Suche nach einer App, die gesundes Leben als Ganzes versteht.</p>
+<img class="ueber-foto" src="assets/img/roman-ehrbar.webp" alt="Roman Ehrbar, Gründer der Gesundheits-App Leviva" width="1200" height="800">
+<h2>Der Gründer: Roman Ehrbar</h2>
+<p>Ich bin Roman Ehrbar, Gründer von Leviva. Sport begleitet mich schon immer: Sieben Jahre habe ich Fussball gespielt, über fünfzehn Jahre Handball. Aus dem Sport weiss ich, wie eng Training, Ernährung, Erholung und Kopf zusammenhängen. Wer in einem Bereich weiterkommen will, braucht alle vier.</p>
+<h2>Warum es Leviva braucht</h2>
+<p>Über die Jahre habe ich viele Apps zum Kalorienzählen und Ernährungstracking ausprobiert. Überzeugt hat mich keine. Die meisten konzentrieren sich nur auf das Essen, während Bewegung, Schlaf und mentale Gesundheit in separaten Apps landen. Dabei entsteht ein gesundes, ausgewogenes Leben genau dort, wo diese Bereiche ineinandergreifen.</p>
+<p>Aus diesem Gedanken ist Leviva entstanden: eine ganzheitliche App, die alle vier Bereiche verbindet und dich jeden Tag ein Stück weiterbringt.</p>
+<h2>Was Leviva anders macht</h2>
 <ul class="ueber-punkte">
-<li><b>Einfach.</b> Eintragen soll so leicht gehen, dass man Leviva auch nach Jahren noch gerne nutzt.</li>
-<li><b>Praktisch im Alltag.</b> Schon beim Einkaufen hilft die Einkaufsliste, gesunde Lebensmittel zu wählen.</li>
-<li><b>Günstig und mit wenig Aufwand.</b> Mit kleinen Schritten zu einem gesunden und ausgeglichenen Leben.</li>
+<li><b>Alles in einer App.</b> Ernährung, Bewegung, Schlaf und Erholung sowie Mental, übersichtlich an einem Ort statt verteilt auf viele Apps.</li>
+<li><b>Einfach eintragen.</b> Erfassen geht in wenigen Sekunden, damit du Leviva nicht nur ein paar Wochen, sondern über Jahre nutzt.</li>
+<li><b>Gesund schon beim Einkauf.</b> Die Einkaufsliste hilft dir, im Laden gute Entscheidungen zu treffen, noch bevor gekocht wird.</li>
+<li><b>Kleine Schritte, grosse Wirkung.</b> Mit wenig Aufwand zu mehr Balance, und das zu einem fairen Preis.</li>
 </ul>
-<h2>Ein Traum seit der Jugend</h2>
-<p>Eine eigene App zu entwickeln, war schon als Jugendlicher mein Traum. Mit Leviva wird er wahr.</p>
-<h2>Bleib in Kontakt</h2>
-<p>Folge Leviva auf <a href="https://www.instagram.com/leviva_app/" rel="noopener">Instagram</a> oder schreib mir über das <a href="kontakt.html">Kontaktformular</a>.</p>
+<h2>Ein Traum, der wahr wird</h2>
+<p>Eine eigene App zu entwickeln, war schon als Jugendlicher mein Traum. Mit Leviva verbinde ich ihn mit dem, was mir am Herzen liegt: Menschen dabei zu helfen, gesünder und ausgeglichener zu leben, Schritt für Schritt und ohne Druck.</p>
+<h2>Bleib dabei</h2>
+<p>Folge Leviva auf <a href="https://www.instagram.com/leviva_app/" rel="noopener">Instagram</a> und erlebe die Entwicklung der App mit, oder schreib mir über das <a href="kontakt.html">Kontaktformular</a>. Ich freue mich über jede Rückmeldung.</p>
 {cta(p)}"""
     extra = ld_tags(krld)
-    return bs.seite("Über uns: Roman Ehrbar und die Idee hinter Leviva", "Warum es Leviva gibt: Roman Ehrbar erzählt, wie aus vielen ausprobierten Ernährungs-Apps die Idee für eine App mit allen vier Bereichen entstand.", "ueber-uns.html", body, p=p, extra=extra)
+    return bs.seite("Über Leviva: die Geschichte hinter der Gesundheits-App aus der Schweiz", "Warum Roman Ehrbar Leviva gegründet hat: eine ganzheitliche Gesundheits-App für Ernährung, Bewegung, Schlaf und Mental, einfach im Alltag und aus der Schweiz.", "ueber-uns.html", body, p=p, extra=extra)
